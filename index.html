@@ -27,7 +27,7 @@
           <li><a href="#">Home</a></li>
           <li><a href="pages/AboutUs.html">About Us</a></li>
           <li><a href="pages/Services.html">Services</a></li>
-          <li><a href="#">Day Programs</a></li>
+          <li><a href="pages/DayProgram.html">Day Programs</a></li>
           <li><a href="#">Join Us</a></li>
           <li><a href="#">Gallery</a></li>
           <li><a href="#">Contact</a></li>
@@ -152,7 +152,7 @@
             building independence, confidence, life skills, and meaningful
             community participation.
           </p>
-          <a href="pages/YouthCare.html" class="btn btn-primary"
+          <a href="pages/DevelopmentalServices.html" class="btn btn-primary"
             >Learn More →</a
           >
         </div>
@@ -243,61 +243,107 @@
         </p>
       </div>
 
-      <div class="who-we-care-grid">
-        <div class="care-card care-card--featured">
-          <span class="care-badge">★ Our Flagship Program</span>
-          <h3>Day Program</h3>
-          <p>
-            Our Day Program is the heart of DDC — a structured, supervised space
-            where clients enjoy therapeutic activities, social connection,
-            meals, and dedicated one-on-one attention every single day.
-          </p>
-          <a href="pages/DayProgram.html" class="btn btn-card-featured"
-            >Learn More →</a
-          >
-        </div>
-        <div class="care-card">
-          <h3>Children</h3>
-          <p>
-            Developmental and family support that helps young clients grow with
-            confidence.
-          </p>
-        </div>
-        <div class="care-card">
-          <h3>Seniors</h3>
-          <p>
-            Compassionate long-term and in-home care that promotes dignity and
-            independence.
-          </p>
-        </div>
-        <div class="care-card">
-          <h3>Youth With Behavioral Challenges</h3>
-          <p>
-            Structured, patient support designed around each young person's
-            behavioral needs.
-          </p>
-        </div>
-        <div class="care-card">
-          <h3>Developmental Disabilities</h3>
-          <p>
-            Person-centered programs that build skills and encourage social
-            inclusion.
-          </p>
-        </div>
-        <div class="care-card">
-          <h3>Mental Health</h3>
-          <p>
-            Coordinated, respectful support that puts each client's wellbeing
-            first.
-          </p>
-        </div>
-        <div class="care-card">
-          <h3>Physical Disabilities &amp; Dementia Care</h3>
-          <p>
-            Specialized care that adapts to changing abilities while preserving
-            comfort and dignity.
-          </p>
-        </div>
+      <div class="who-we-care-accordion">
+        <details class="accordion-item who-care-item--featured" open>
+          <summary>
+            <span class="who-care-summary-text">
+              <span class="care-badge">★ Our Flagship Program</span>
+              <span class="who-care-title">Day Program</span>
+            </span>
+            <span class="accordion-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="accordion-content">
+            <p>
+              Our Day Program is the heart of DDC — a structured, supervised
+              space where clients enjoy therapeutic activities, social
+              connection, meals, and dedicated one-on-one attention every single
+              day.
+            </p>
+            <a href="pages/DayProgram.html" class="btn btn-card-featured"
+              >Learn More →</a
+            >
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary>
+            <span class="who-care-title">Children</span>
+            <span class="accordion-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="accordion-content">
+            <p>
+              Developmental and family support that helps young clients grow
+              with confidence.
+            </p>
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary>
+            <span class="who-care-title">Seniors</span>
+            <span class="accordion-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="accordion-content">
+            <p>
+              Compassionate long-term and in-home care that promotes dignity and
+              independence.
+            </p>
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary>
+            <span class="who-care-title">Youth With Behavioral Challenges</span>
+            <span class="accordion-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="accordion-content">
+            <p>
+              Structured, patient support designed around each young person's
+              behavioral needs.
+            </p>
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary>
+            <span class="who-care-title">Developmental Disabilities</span>
+            <span class="accordion-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="accordion-content">
+            <p>
+              Person-centered programs that build skills and encourage social
+              inclusion.
+            </p>
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary>
+            <span class="who-care-title"
+              >Physical Disabilities &amp; Dementia Care</span
+            >
+            <span class="accordion-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="accordion-content">
+            <p>
+              Specialized care that adapts to changing abilities while
+              preserving comfort and dignity.
+            </p>
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary>
+            <span class="who-care-title">Mental Health</span>
+            <span class="accordion-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="accordion-content">
+            <p>
+              Coordinated, respectful support that puts each client's wellbeing
+              first.
+            </p>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -393,7 +439,7 @@
       </div>
     </section>
 
-    <footer class="site-footer">
+    <footer class="site-footer site-footer--white">
       <div class="footer-main">
         <div class="footer-about">
           <a href="index.html" class="footer-logo">

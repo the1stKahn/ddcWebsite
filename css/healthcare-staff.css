@@ -1,0 +1,387 @@
+.hero--staffing {
+  background: url("../images/staffHealthCare.png") no-repeat center center;
+  background-size: cover;
+  aspect-ratio: 1893 / 437;
+  min-height: 480px;
+}
+
+.hero--staffing::before {
+  background: linear-gradient(
+    120deg,
+    rgba(10, 20, 35, 0.88) 0%,
+    rgba(10, 25, 45, 0.72) 45%,
+    rgba(10, 25, 45, 0.4) 100%
+  );
+}
+
+/* Intro */
+.staffing-intro {
+  background: #fff;
+  padding: 90px 40px;
+}
+
+.staffing-intro-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.staffing-intro-content .eyebrow {
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.staffing-intro-content h2 {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  color: rgb(35, 151, 245);
+  font-size: 2.4rem;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.staffing-intro-content p {
+  color: #5a6472;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.staffing-intro-content p.eyebrow {
+  color: #64ae01;
+  line-height: normal;
+}
+
+.staffing-screening {
+  background: #f4f7fb;
+  border-left: 4px solid #86d101;
+  border-radius: 16px;
+  padding: 36px 32px;
+}
+
+.staffing-screening h3 {
+  color: #0a1423;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.staffing-checks {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.staffing-checks li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #3f4750;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.staffing-checks .check {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(35, 151, 245, 0.12);
+  color: rgb(35, 151, 245);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Organization questions */
+.staffing-questions {
+  background: #f4f7fb;
+  padding: 90px 40px;
+}
+
+.staffing-questions-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.question-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 36px 28px;
+  box-shadow: 0 14px 34px rgba(10, 20, 35, 0.08);
+}
+
+.question-card .question-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(134, 209, 1, 0.15);
+  color: #64ae01;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.question-card p {
+  color: #0a1423;
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.staffing-questions-cta {
+  text-align: center;
+  margin-top: 48px;
+  color: #5a6472;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.staffing-questions-cta a:not(.btn) {
+  color: rgb(35, 151, 245);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.staffing-questions-cta a:not(.btn):hover {
+  text-decoration: underline;
+}
+
+/* Roles */
+.staffing-roles {
+  background: #fff;
+  padding: 90px 40px;
+}
+
+.staffing-roles-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.role-card {
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+  padding: 32px 20px;
+  text-align: center;
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.role-card:hover {
+  border-color: rgb(35, 151, 245);
+  transform: translateY(-4px);
+}
+
+.role-card .role-abbr {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(35, 151, 245, 0.1);
+  color: rgb(35, 151, 245);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.role-card h3 {
+  color: #0a1423;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* CTA */
+.staffing-cta-section {
+  background: #0a1423;
+  padding: 90px 40px;
+  text-align: center;
+}
+
+.staffing-cta-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.staffing-cta-content .eyebrow {
+  color: #86d101;
+  margin-bottom: 16px;
+}
+
+.staffing-cta-content h2 {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  color: #fff;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.staffing-cta-content p {
+  color: #d5dae1;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.staffing-cta-content p a {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Long email addresses must wrap instead of overflowing narrow screens */
+.staffing-questions-cta a,
+.staffing-cta-content p a {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1100px) {
+  .staffing-roles-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .hero--staffing {
+    min-height: 380px;
+  }
+
+  .staffing-intro,
+  .staffing-questions,
+  .staffing-roles {
+    padding: 64px 24px;
+  }
+
+  .staffing-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .staffing-intro-content h2,
+  .staffing-questions .services-summary-header h2,
+  .staffing-roles .services-summary-header h2 {
+    font-size: 2rem;
+  }
+
+  .staffing-questions .services-summary-header,
+  .staffing-roles .services-summary-header {
+    margin-bottom: 40px;
+  }
+
+  .staffing-questions-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .staffing-questions-grid .question-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .staffing-questions-cta {
+    margin-top: 36px;
+  }
+}
+
+@media (max-width: 700px) {
+  .staffing-roles-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  /* Five cards in two columns: let the last one span the full row */
+  .staffing-roles-grid .role-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .staffing-questions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .staffing-cta-section {
+    padding: 64px 24px;
+  }
+
+  .staffing-cta-content h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero--staffing {
+    min-height: 260px;
+  }
+
+  .staffing-intro,
+  .staffing-questions,
+  .staffing-roles,
+  .staffing-cta-section {
+    padding: 48px 16px;
+  }
+
+  .staffing-intro-grid {
+    gap: 32px;
+  }
+
+  .staffing-intro-content h2,
+  .staffing-questions .services-summary-header h2,
+  .staffing-roles .services-summary-header h2 {
+    font-size: 1.6rem;
+  }
+
+  .staffing-intro-content p,
+  .question-card p,
+  .staffing-questions-cta,
+  .staffing-cta-content p {
+    font-size: 1rem;
+  }
+
+  .staffing-screening {
+    padding: 28px 20px;
+  }
+
+  .question-card {
+    padding: 28px 22px;
+  }
+
+  .role-card {
+    padding: 24px 12px;
+  }
+
+  .role-card .role-abbr {
+    width: 52px;
+    height: 52px;
+    font-size: 0.9rem;
+    margin-bottom: 14px;
+  }
+
+  .role-card h3 {
+    font-size: 0.92rem;
+  }
+
+  .staffing-cta-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .staffing-cta-content .btn {
+    display: block;
+    width: 100%;
+  }
+}

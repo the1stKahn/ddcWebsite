@@ -1,0 +1,338 @@
+.hero--developmental {
+  background: url("../images/DDCSpareImage.png") no-repeat center 30%;
+  background-size: cover;
+  min-height: 560px;
+}
+
+.hero--developmental::before {
+  background: linear-gradient(
+    120deg,
+    rgba(10, 20, 35, 0.94) 0%,
+    rgba(10, 25, 45, 0.84) 45%,
+    rgba(10, 25, 45, 0.55) 100%
+  );
+}
+
+/* Image + text sections */
+.dev-split {
+  background: #fff;
+  padding: 90px 40px;
+}
+
+.dev-split--tinted {
+  background: #f4f7fb;
+}
+
+.dev-split-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.dev-split-image img {
+  display: block;
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.dev-split-content .eyebrow {
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.dev-split-content h2 {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  color: rgb(35, 151, 245);
+  font-size: 2.4rem;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.dev-split-content p:not(.eyebrow) {
+  color: #5a6472;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.dev-split-content a {
+  color: rgb(35, 151, 245);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.dev-split-content a:hover {
+  text-decoration: underline;
+}
+
+.dev-split-content p.dev-call {
+  color: #0a1423;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+.dev-checks {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dev-checks li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #3f4750;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.dev-checks .check {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(35, 151, 245, 0.12);
+  color: rgb(35, 151, 245);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Services */
+.dev-services {
+  background: #fff;
+  padding: 90px 40px;
+}
+
+.dev-services-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.dev-service-card {
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+  padding: 32px 28px;
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.dev-service-card:hover {
+  border-color: rgb(35, 151, 245);
+  transform: translateY(-4px);
+}
+
+.dev-service-icon {
+  display: block;
+  width: 32px;
+  height: 32px;
+  color: #64ae01;
+  margin-bottom: 18px;
+}
+
+.dev-service-card h3 {
+  color: #0a1423;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.dev-service-card p {
+  color: #5a6472;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Mission */
+.dev-mission {
+  background: #f3faec;
+  padding: 90px 40px;
+  text-align: center;
+}
+
+.dev-mission-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.dev-mission-content .eyebrow {
+  margin-bottom: 16px;
+}
+
+.dev-mission-content h2 {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  color: rgb(35, 151, 245);
+  font-size: 2.4rem;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.dev-mission-content p:not(.eyebrow) {
+  color: #3f4750;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.dev-mission-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* CTA */
+.dev-cta-section {
+  background: #0a1423;
+  padding: 90px 40px;
+  text-align: center;
+}
+
+.dev-cta-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.dev-cta-content .eyebrow {
+  color: #86d101;
+  margin-bottom: 16px;
+}
+
+.dev-cta-content h2 {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  color: #fff;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.dev-cta-content p {
+  color: #d5dae1;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+/* Long email addresses must wrap instead of overflowing narrow screens */
+.dev-cta-content p a {
+  color: #fff;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1100px) {
+  .dev-services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .hero--developmental {
+    min-height: 420px;
+  }
+
+  .dev-split,
+  .dev-services,
+  .dev-mission {
+    padding: 64px 24px;
+  }
+
+  .dev-split-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  /* Keep the image above the text when the columns stack */
+  .dev-split-grid--reverse .dev-split-image {
+    order: -1;
+  }
+
+  .dev-split-image img {
+    height: 320px;
+  }
+
+  .dev-split-content h2,
+  .dev-services .services-summary-header h2,
+  .dev-mission-content h2 {
+    font-size: 2rem;
+  }
+
+  .dev-services .services-summary-header {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 700px) {
+  .dev-services-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .dev-cta-section {
+    padding: 64px 24px;
+  }
+
+  .dev-cta-content h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero--developmental {
+    min-height: 320px;
+  }
+
+  .dev-split,
+  .dev-services,
+  .dev-mission,
+  .dev-cta-section {
+    padding: 48px 16px;
+  }
+
+  .dev-split-grid {
+    gap: 32px;
+  }
+
+  .dev-split-image img {
+    height: 240px;
+  }
+
+  .dev-split-content h2,
+  .dev-services .services-summary-header h2,
+  .dev-mission-content h2 {
+    font-size: 1.6rem;
+  }
+
+  .dev-split-content p:not(.eyebrow),
+  .dev-mission-content p:not(.eyebrow),
+  .dev-cta-content p {
+    font-size: 1rem;
+  }
+
+  .dev-service-card {
+    padding: 24px 20px;
+  }
+
+  .dev-cta-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .dev-cta-content .btn {
+    display: block;
+    width: 100%;
+  }
+}

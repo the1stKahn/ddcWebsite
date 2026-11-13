@@ -430,6 +430,10 @@ body {
   padding: 64px 40px 32px;
 }
 
+.site-footer--white {
+  background: #fff;
+}
+
 .footer-main {
   max-width: 1300px;
   margin: 0 auto;
@@ -749,80 +753,133 @@ body {
   line-height: 1.6;
 }
 
-.who-we-care-grid {
+.who-we-care-accordion {
   max-width: 1300px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  gap: 16px;
+  align-items: start;
 }
 
-.care-card {
-  background: #488200;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 16px;
-  padding: 28px 26px;
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease;
-}
-
-.care-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 20px 40px rgba(63, 114, 0, 0.25);
-}
-
-.care-card h3 {
-  color: #fff;
-  font-size: 1.05rem;
-  font-weight: 700;
-  margin-bottom: 10px;
-}
-
-.care-card p {
-  color: #fff;
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.care-card--featured {
+.who-care-item--featured {
   grid-column: 1 / -1;
+}
+
+.accordion-item {
+  background: #fff;
+  border: 1px solid rgba(10, 20, 35, 0.08);
+  border-radius: 16px;
+  padding: 8px 28px;
+  box-shadow: 0 10px 26px rgba(10, 20, 35, 0.06);
+}
+
+.accordion-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 0;
+  color: #0a1423;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.accordion-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-icon {
+  position: relative;
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: rgba(35, 151, 245, 0.12);
+}
+
+.accordion-icon::before,
+.accordion-icon::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background: rgb(35, 151, 245);
+  transform: translate(-50%, -50%);
+  transition: transform 0.2s ease;
+}
+
+.accordion-icon::before {
+  width: 12px;
+  height: 2px;
+}
+
+.accordion-icon::after {
+  width: 2px;
+  height: 12px;
+}
+
+.accordion-item[open] .accordion-icon::after {
+  transform: translate(-50%, -50%) rotate(90deg) scale(0);
+}
+
+.accordion-content {
+  padding-bottom: 24px;
+}
+
+.accordion-content p {
+  color: #5a6472;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.who-care-item--featured {
   background: linear-gradient(135deg, rgb(35, 151, 245), #1568c4);
   border: none;
-  padding: 48px 52px;
-  box-shadow: 0 24px 50px rgba(35, 151, 245, 0.35);
+  box-shadow: 0 20px 40px rgba(35, 151, 245, 0.3);
 }
 
-.care-card--featured:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 30px 58px rgba(35, 151, 245, 0.4);
+.who-care-item--featured summary {
+  color: #fff;
+}
+
+.who-care-item--featured .accordion-icon {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.who-care-item--featured .accordion-icon::before,
+.who-care-item--featured .accordion-icon::after {
+  background: #fff;
+}
+
+.who-care-item--featured .accordion-content p {
+  color: #eaf3ff;
+  font-size: 1.05rem;
+  margin-bottom: 24px;
+}
+
+.who-care-summary-text {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
 }
 
 .care-badge {
   display: inline-block;
   background: #64ae01;
   color: #fff;
-  font-size: 0.85rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.03em;
-  padding: 6px 16px;
+  padding: 5px 14px;
   border-radius: 999px;
-  margin-bottom: 18px;
 }
 
-.care-card--featured h3 {
-  color: #fff;
-  font-size: 2.6rem;
-  font-weight: 800;
-  margin-bottom: 16px;
-}
-
-.care-card--featured p {
-  color: #eaf3ff;
+.who-care-title {
   font-size: 1.15rem;
-  line-height: 1.7;
-  max-width: 700px;
-  margin-bottom: 28px;
 }
 
 .btn-card-featured {
@@ -841,33 +898,23 @@ body {
     padding: 64px 24px;
   }
 
-  .who-we-care-grid {
+  .who-we-care-accordion {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  .care-card--featured {
-    padding: 36px 32px;
-  }
-
-  .care-card--featured h3 {
-    font-size: 2rem;
   }
 }
 
 @media (max-width: 600px) {
-  .who-we-care-grid {
+  .who-we-care-accordion {
     grid-template-columns: 1fr;
   }
+}
 
-  .care-card--featured {
-    padding: 30px 24px;
+@media (max-width: 600px) {
+  .who-care-summary-text {
+    gap: 10px;
   }
 
-  .care-card--featured h3 {
-    font-size: 1.7rem;
-  }
-
-  .care-card--featured p {
+  .who-care-title {
     font-size: 1rem;
   }
 }
