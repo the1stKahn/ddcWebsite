@@ -1,6 +1,6 @@
 /* Hero */
 .hero--home-care {
-  background: url("../images/HomeCareCardImage.png") no-repeat center 30%;
+  background: url("../images/HomeCareCardImage.webp") no-repeat center 30%;
   background-size: cover;
   min-height: 560px;
 }
