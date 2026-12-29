@@ -1,0 +1,212 @@
+/* Hero */
+.hero--training {
+  background: url("../images/trainingStaff.webp") no-repeat center 45%;
+  background-size: cover;
+  min-height: 560px;
+}
+
+.hero--training::before {
+  background: linear-gradient(
+    100deg,
+    rgba(10, 20, 35, 0.94) 0%,
+    rgba(10, 25, 45, 0.82) 45%,
+    rgba(10, 25, 45, 0.35) 100%
+  );
+}
+
+/* Why it matters */
+.training-why {
+  background: #fff;
+  padding: 90px 40px;
+}
+
+.training-why-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.training-why-image img {
+  display: block;
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 20px;
+}
+
+.training-why-content h2 {
+  color: rgb(35, 151, 245);
+  font-size: 2.4rem;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.training-why-content p:not(.eyebrow) {
+  color: #5a6472;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.training-why-content strong {
+  color: #0a1423;
+}
+
+/* What you gain */
+.training-skills {
+  background: #f3faec;
+  padding: 90px 40px;
+}
+
+.training-skills-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+
+.training-skills-grid div {
+  border-top: 3px solid #64ae01;
+  padding-top: 28px;
+}
+
+.training-skills-grid dt {
+  color: #0a1423;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.training-skills-grid dd {
+  color: #5a6472;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* Contact */
+.training-contact {
+  background: #0a1423;
+  padding: 90px 40px;
+}
+
+.training-contact-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.training-contact .eyebrow {
+  color: #86d101;
+}
+
+.training-contact-content h2 {
+  color: #fff;
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.training-contact-content p:not(.eyebrow) {
+  color: #d5dae1;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.training-contact-content p a {
+  color: #fff;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.training-contact-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 40px;
+}
+
+.training-contact-card h3 {
+  color: #0a1423;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.training-contact-card ul {
+  list-style: none;
+}
+
+.training-contact-card li {
+  color: #3f4750;
+  line-height: 1.5;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(10, 20, 35, 0.1);
+}
+
+.training-contact-card li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .training-why,
+  .training-skills,
+  .training-contact {
+    padding: 64px 24px;
+  }
+
+  .training-why-grid,
+  .training-contact-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .training-why-image img {
+    height: 360px;
+  }
+
+  .training-why-content h2 {
+    font-size: 2rem;
+  }
+
+  .training-contact-content h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .training-skills-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .training-skills .services-summary-header {
+    margin-bottom: 40px;
+  }
+
+  .training-skills .services-summary-header h2 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+  }
+
+  .training-why-image img {
+    height: 260px;
+  }
+
+  .training-contact-card {
+    padding: 28px 24px;
+  }
+}

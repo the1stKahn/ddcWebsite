@@ -12,7 +12,7 @@ body {
   position: relative;
   width: 100%;
   min-height: 100vh;
-  background: url("../images/HeroImage.webp") no-repeat center center;
+  background: url("../images/MainOffice.webp") no-repeat 85% center;
   background-size: cover;
   display: flex;
   flex-direction: column;

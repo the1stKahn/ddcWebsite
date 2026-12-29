@@ -1,0 +1,415 @@
+/* Hero: positioned low to show the group while cropping the photo date stamp */
+.hero--residential {
+  background: url("../images/MardiGras.webp") no-repeat center 74%;
+  background-size: cover;
+  min-height: 600px;
+}
+
+.hero--residential::before {
+  background: linear-gradient(
+    100deg,
+    rgba(10, 20, 35, 0.94) 0%,
+    rgba(10, 25, 45, 0.82) 45%,
+    rgba(10, 25, 45, 0.3) 100%
+  );
+}
+
+/* Shared section layout */
+.residential-intro,
+.residential-life,
+.residential-family {
+  background: #fff;
+  padding: 90px 40px;
+}
+
+.residential-split {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+/* Portrait photos: square frame keeps faces in view at every width */
+.residential-image img {
+  display: block;
+  width: 100%;
+  max-width: 620px;
+  margin: 0 auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 15%;
+  border-radius: 20px;
+}
+
+.residential-copy h2 {
+  color: rgb(35, 151, 245);
+  font-size: 2.4rem;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.residential-copy p:not(.eyebrow) {
+  color: #5a6472;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.residential-copy strong {
+  color: #0a1423;
+}
+
+/* Key facts */
+.residential-facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-top: 32px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(10, 20, 35, 0.14);
+}
+
+.residential-facts div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+}
+
+.residential-facts dd {
+  color: #0f2a47;
+  font-size: 3.4rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.residential-facts dt {
+  color: #5a6472;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Who we support */
+.residential-who {
+  background: #f4f7fb;
+  padding: 90px 40px;
+}
+
+.residential-needs {
+  list-style: none;
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.residential-needs li {
+  background: #fff;
+  border: 1px solid rgba(10, 20, 35, 0.1);
+  border-radius: 999px;
+  padding: 16px 28px;
+  color: #0a1423;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Life at home */
+.residential-activities {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 32px;
+  margin-bottom: 28px;
+}
+
+.residential-activities li {
+  border-top: 1px solid rgba(10, 20, 35, 0.14);
+  padding: 16px 0;
+  color: #0a1423;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Individual Support Plan */
+.residential-plan {
+  background: #0f2a47;
+  padding: 90px 40px;
+}
+
+.residential-plan-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.residential-plan .eyebrow,
+.residential-cta .eyebrow {
+  color: #86d101;
+}
+
+.residential-plan h2 {
+  color: #fff;
+  font-size: 2.4rem;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.residential-plan-copy p:not(.eyebrow) {
+  color: #d5dae1;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.residential-plan-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 40px;
+}
+
+.residential-plan-card h3 {
+  color: #0a1423;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.residential-plan-card ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 24px;
+}
+
+.residential-plan-card li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #3f4750;
+  line-height: 1.5;
+}
+
+.residential-plan-card .check {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(35, 151, 245, 0.12);
+  color: rgb(35, 151, 245);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Residential home to mentor home */
+.residential-pathway {
+  background: #f3faec;
+  padding: 90px 40px;
+}
+
+.residential-stages {
+  list-style: none;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 88px;
+}
+
+.residential-stages li {
+  position: relative;
+  background: #fff;
+  border: 1px solid rgba(10, 20, 35, 0.08);
+  border-radius: 18px;
+  padding: 36px 32px;
+}
+
+.residential-stages li:first-child::after {
+  content: "→";
+  position: absolute;
+  top: 50%;
+  right: -45px;
+  transform: translate(50%, -50%);
+  color: #64ae01;
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.residential-stages h3 {
+  color: #0a1423;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.residential-stages p {
+  color: #5a6472;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Families */
+.residential-family-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.residential-day-program {
+  background: #f4f7fb;
+  border-radius: 20px;
+  padding: 40px;
+}
+
+.residential-day-program h3 {
+  color: #0a1423;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.residential-day-program p {
+  color: #5a6472;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+/* CTA */
+.residential-cta {
+  background: #0a1423;
+  padding: 90px 40px;
+  text-align: center;
+}
+
+.residential-cta h2 {
+  color: #fff;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.residential-cta p:not(.eyebrow) {
+  max-width: 700px;
+  margin: 0 auto 32px;
+  color: #d5dae1;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+/* Responsive */
+/* Keep the date stamp cropped as the photo gets less vertical overflow */
+@media (max-width: 1400px) {
+  .hero--residential {
+    background-position: center 40%;
+  }
+}
+
+@media (max-width: 1200px) {
+  .hero--residential {
+    background-size: auto 115%;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero--residential {
+    min-height: 520px;
+  }
+
+  .residential-intro,
+  .residential-who,
+  .residential-life,
+  .residential-plan,
+  .residential-pathway,
+  .residential-family,
+  .residential-cta {
+    padding: 64px 24px;
+  }
+
+  .residential-split,
+  .residential-plan-grid,
+  .residential-family-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .residential-stages {
+    grid-template-columns: 1fr;
+    gap: 64px;
+  }
+
+  .residential-stages li:first-child::after {
+    content: "↓";
+    top: auto;
+    right: auto;
+    bottom: -33px;
+    left: 50%;
+    transform: translate(-50%, 50%);
+  }
+
+  .residential-copy h2,
+  .residential-plan h2 {
+    font-size: 2rem;
+  }
+
+  .residential-cta h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero--residential .hero-body {
+    padding: 40px 24px;
+  }
+
+  .hero--residential .hero-content h1 {
+    font-size: 1.9rem;
+  }
+
+  .residential-who .services-summary-header,
+  .residential-pathway .services-summary-header {
+    margin-bottom: 40px;
+  }
+
+  .residential-who h2,
+  .residential-pathway h2 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+  }
+
+  .residential-needs {
+    gap: 12px;
+  }
+
+  .residential-needs li {
+    padding: 12px 20px;
+    font-size: 0.95rem;
+  }
+
+  .residential-plan-card,
+  .residential-day-program {
+    padding: 28px 24px;
+  }
+}
+
+@media (max-width: 420px) {
+  .residential-plan-card ul {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
